@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <TC_Quest_Chased.questNameRules.rulesStrings>
+    <li>questName->思い出す[joiner_nameDef]</li>
+    <li>questName->逃げる転生者</li>
+    <li>questName->[joiner_nameDef]の二度目の人生</li>
+    <li>questName->[enemyFaction_pawnsPlural]に追われる[joiner_nameDef]</li>
+  </TC_Quest_Chased.questNameRules.rulesStrings>
+  <TC_Quest_Chased.questDescriptionRules.rulesStrings>
+    <li>questDescription->[joiner_age]歳の[joiner_title], [joiner_nameDef]が近くから通信して来ました.[joiner_pronoun]は,別の世界で一度生きたことがあり,それからずっとこのような場所を探していたと言います.\n\nしかし[enemyFaction_name]の[enemyFaction_pawnsPlural]がすぐ後ろに迫っています.受け入れるなら,追っ手を撃退しなければなりません.[enemyFaction_pawnsPlural]の構成: \n\n[raid/raidPawnKinds]</li>
+  </TC_Quest_Chased.questDescriptionRules.rulesStrings>
+  <TC_Quest_Chased.LetterLabelChasingSoul.slateRef>{BASELABEL}: [../joiner_nameDef]の追っ手</TC_Quest_Chased.LetterLabelChasingSoul.slateRef>
+  <TC_Quest_Chased.LetterTextChasingSoul.slateRef>{BASETEXT}\n\n[enemyFaction_pawnsPlural]は[../joiner_nameDef]を追って来ました.</TC_Quest_Chased.LetterTextChasingSoul.slateRef>
+
+  <TC_Quest_Prisoner.questNameRules.rulesStrings>
+    <li>questName->[prisoner_nameDef]の解放</li>
+    <li>questName->囚われの[prisoner_nameDef]</li>
+    <li>questName->囚われた転生者</li>
+  </TC_Quest_Prisoner.questNameRules.rulesStrings>
+  <TC_Quest_Prisoner.questDescriptionRules.rulesStrings>
+    <li>questDescription->[siteFaction_name]に捕らわれている囚人が,無線機を手に入れて連絡して来ました.[prisoner_age]歳の[prisoner_title], [prisoner_nameDef]は,前世でこのコロニーを知っていたと言い,助けに来てほしいと訴えています.\n\nキャンプから救出すれば,[prisoner_pronoun]は仲間に加わります.[prisoner_pronoun]の話では,[allSitePartsDescriptionsExceptFirst][tenseiRelationInfo]</li>
+  </TC_Quest_Prisoner.questDescriptionRules.rulesStrings>
+
+  <TC_Quest_Refugee.questNameRules.rulesStrings>
+    <li>questName->[refugee_nameDef]を探して</li>
+    <li>questName->行き倒れの[refugee_nameDef]</li>
+    <li>questName->助けを待つ転生者</li>
+  </TC_Quest_Refugee.questNameRules.rulesStrings>
+  <TC_Quest_Refugee.questDescriptionRules.rulesStrings>
+    <li>questDescription->弱い信号が届きました.[refugee_age]歳の[refugee_title], [refugee_nameDef]が負傷して動けずにいます.\n\n[refugee_pronoun]は,別の人生の記憶を持ったままこの世界で目覚め,信じられるのはあなたたちだけだと言います.救出すれば仲間に加わります.\n\n[refugee_nameDef]の話では,[allSitePartsDescriptionsExceptFirst][tenseiRelationInfo]</li>
+  </TC_Quest_Refugee.questDescriptionRules.rulesStrings>
+  <TC_Quest_Refugee.LetterLabelSoulLost.slateRef>クエスト期限切れ: [resolvedQuestName]</TC_Quest_Refugee.LetterLabelSoulLost.slateRef>
+  <TC_Quest_Refugee.LetterTextSoulLost.slateRef>[refugee_nameDef]からの信号が途絶えました.もう救出はできません.それでも,その魂はいつかまた戻って来るかもしれません.</TC_Quest_Refugee.LetterTextSoulLost.slateRef>
+
+</LanguageData>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Tensei Colonists</name>
+	<packageId>klr.TenseiColonists</packageId>
+	<author>Kulur</author>
+	<modVersion>0.1.0</modVersion>
+	<supportedVersions>
+		<li>1.6</li>
+		<li>1.7</li>
+	</supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>brrainz.harmony</li>
+	</loadAfter>
+	<modIconPath IgnoreIfNoMatchingField="True">TenseiColonists/ModIcon</modIconPath>
+	<description>Save colonists from one game and let them be reborn in another.
+
+Colonists you save join a later game through one of six ways: wanderer, chased by raiders, prisoner rescue, stranded refugee, wild person or drop pod. You choose what they keep from their previous life (traits, skills, genes, injuries, gear, memories, relations, records, title, psychic powers), for everyone or per colonist.
+
+- A saved colonist can also be picked as a starting colonist when you begin a new game.
+- Can be added to or removed from an existing save.
+- Colonists saved with the VeteranColonist mod can be imported.
+- Settings: Options > Mod settings > Tensei Colonists.
+
+Inspired by VeteranColonist by Udon. All code, defs and art are new.
+
+---
+
+あるゲームで育てた入植者を保存して,別のゲームに転生させます.
+
+保存した入植者は,放浪者,追われる者,囚われの身,行き倒れ,野人,ポッド降下の6つの方法で登場します.前世から何を引き継ぐか(特性,スキル,遺伝子,負傷,装備,記憶,人間関係,記録,爵位,超能力)を,全員共通または入植者ごとに選べます.
+
+- 新規ゲーム開始時の入植者作成画面で,転生者を初期メンバーに選ぶこともできます.
+- 途中のセーブデータに追加,削除できます.
+- VeteranColonistで保存した入植者を取り込めます.
+- 設定: オプション > MOD設定 > Tensei Colonists
+
+UdonさんのVeteranColonistに着想を得ています.コード,定義,画像はすべて新しく作ったものです.</description>
+</ModMetaData>

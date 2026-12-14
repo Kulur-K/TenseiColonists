@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <SitePartDef>
+    <defName>TC_DownedRefugee</defName>
+    <label>stranded soul</label>
+    <description>A wounded traveller from another life, unable to move.</description>
+    <workerClass>TenseiColonists.SitePartWorker_TenseiRefugee</workerClass>
+    <siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
+    <expandingIconTexture>World/WorldObjects/Expanding/Sites/DownedRefugee</expandingIconTexture>
+    <forceExitAndRemoveMapCountdownDurationDays>16</forceExitAndRemoveMapCountdownDurationDays>
+    <increasesPopulation>true</increasesPopulation>
+    <handlesWorldObjectTimeoutInspectString>true</handlesWorldObjectTimeoutInspectString>
+    <tags>
+      <li>TC_DownedRefugee</li>
+    </tags>
+  </SitePartDef>
+
+  <GenStepDef>
+    <defName>TC_DownedRefugee</defName>
+    <linkWithSite>TC_DownedRefugee</linkWithSite>
+    <order>1600</order>
+    <genStep Class="GenStep_DownedRefugee">
+      <count>1</count>
+      <nearMapCenter>true</nearMapCenter>
+    </genStep>
+  </GenStepDef>
+
+  <SitePartDef>
+    <defName>TC_Prisoner</defName>
+    <label>captive soul</label>
+    <description>A traveller from another life, held prisoner. Free them and they will join you.</description>
+    <workerClass>TenseiColonists.SitePartWorker_TenseiPrisoner</workerClass>
+    <siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
+    <expandingIconTexture>World/WorldObjects/Expanding/Sites/Prisoner</expandingIconTexture>
+    <forceExitAndRemoveMapCountdownDurationDays>6</forceExitAndRemoveMapCountdownDurationDays>
+    <requiresFaction>true</requiresFaction>
+    <increasesPopulation>true</increasesPopulation>
+    <handlesWorldObjectTimeoutInspectString>true</handlesWorldObjectTimeoutInspectString>
+    <tags>
+      <li>TC_Prisoner</li>
+    </tags>
+  </SitePartDef>
+
+  <GenStepDef>
+    <defName>TC_Prisoner</defName>
+    <linkWithSite>TC_Prisoner</linkWithSite>
+    <order>1600</order>
+    <genStep Class="GenStep_PrisonerWillingToJoin">
+      <count>1</count>
+      <nearMapCenter>true</nearMapCenter>
+    </genStep>
+  </GenStepDef>
+
+</Defs>

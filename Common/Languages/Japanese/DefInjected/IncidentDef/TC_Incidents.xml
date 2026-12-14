@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TC_Wanderer.label>転生者の来訪: 放浪者</TC_Wanderer.label>
+  <TC_Wanderer.letterLabel>{PAWN_nameDef}の到着</TC_Wanderer.letterLabel>
+  <TC_Wanderer.letterText>{PAWN_nameDef}がマップの端から歩いて来て,仲間に加わりたいと言っています.\n\n{PAWN_pronoun}は別の世界で生きた記憶を持っていて,ずっとこのコロニーを探していたかのように辺りを見回しています.</TC_Wanderer.letterText>
+  <TC_WildMan.label>転生者の来訪: 野人</TC_WildMan.label>
+  <TC_WildMan.letterLabel>野人: {PAWN_nameDef}</TC_WildMan.letterLabel>
+  <TC_WildMan.letterText>{PAWN_nameDef}という野人がこの辺りに迷い込んで来ました.\n\nどこか見覚えのある顔です.前世の記憶はあっても,人の中での暮らし方を忘れてしまったようです.手なずけるか捕らえれば,仲間に戻せます.</TC_WildMan.letterText>
+  <TC_DropPod.label>転生者の来訪: ポッド降下</TC_DropPod.label>
+  <TC_DropPod.letterLabel>{PAWN_nameDef}が空から</TC_DropPod.letterLabel>
+  <TC_DropPod.letterText>近くにドロップポッドが落ちて来ました.中にいた{PAWN_nameDef}が,コロニーに加わります.\n\n誰がポッドを送ったのかは分かりません.{PAWN_nameDef}は,前の人生でもここに来たことがある,とだけ言っています.</TC_DropPod.letterText>
+</LanguageData>

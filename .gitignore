@@ -1,0 +1,10 @@
+# Build output (built in the cloud / on deploy)
+Source/Build/*/obj/
+Source/Build/*/bin/
+*.user
+.vs/
+1.6/Assemblies/
+1.7/Assemblies/
+# Art drafts (the chosen ones are About/Preview.png and Textures/TenseiColonists/ModIcon.png)
+/Preview-*.png
+Textures/TenseiColonists/ModIcon-*.png

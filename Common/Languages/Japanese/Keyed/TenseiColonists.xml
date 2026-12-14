@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- タブと共通 -->
+  <TC_Tab_Colonists>入植者</TC_Tab_Colonists>
+  <TC_Tab_Inherit>引き継ぎ</TC_Tab_Inherit>
+  <TC_Tab_Arrival>登場</TC_Tab_Arrival>
+  <TC_Reset>初期値に戻す</TC_Reset>
+  <TC_Reset_Tip>このMODの設定をすべて初期値に戻します.保存した入植者のファイルと上書き防止は残ります.</TC_Reset_Tip>
+  <TC_ResetConfirm>Tensei Colonistsの設定をすべて初期値に戻しますか? 保存した入植者には影響しません.</TC_ResetConfirm>
+
+  <!-- 書き出し -->
+  <TC_ExportList>入植者を保存</TC_ExportList>
+  <TC_ExportList_Tip>今のゲームの入植者と奴隷です(キャラバンで外出中の人も含みます).ファイルに保存する人にチェックを入れます.</TC_ExportList_Tip>
+  <TC_StartGameToExport>入植者を保存するには,ゲームを読み込んでください.</TC_StartGameToExport>
+  <TC_SlaveMark>(奴隷)</TC_SlaveMark>
+  <TC_AwayMark>(外出中)</TC_AwayMark>
+  <TC_AlreadySaved_Tip>保存済みです.もう一度保存するとファイルを更新します.</TC_AlreadySaved_Tip>
+  <TC_SelectAll>すべて選択</TC_SelectAll>
+  <TC_SelectNone>選択を解除</TC_SelectNone>
+  <TC_Export>チェックした人を保存 ({0})</TC_Export>
+  <TC_Export_Tip>チェックした入植者を保存します.保存済みの人は確認してから更新します.上書き防止中のファイルは上書きしません.</TC_Export_Tip>
+  <TC_OverwriteConfirm>次の入植者はすでに保存されています.上書きすると以前の保存内容は失われます.</TC_OverwriteConfirm>
+  <TC_Overwrite>上書きして保存</TC_Overwrite>
+  <TC_NewOnly>新規のみ保存</TC_NewOnly>
+  <TC_Exported>保存しました:</TC_Exported>
+  <TC_NothingExported>保存した入植者はいません.</TC_NothingExported>
+  <TC_ProtectedSkipped>上書き防止中のため保存しなかった入植者:</TC_ProtectedSkipped>
+
+  <!-- 保存済み一覧 -->
+  <TC_SavedList>保存済みの入植者 ({0})</TC_SavedList>
+  <TC_SavedList_Tip>緑: 待機中で,登場できます.灰: 除外中,またはこの世界ではまだ生まれていません.青: 登場の途中(クエストや野人).黄: このコロニーに在籍.赤: 登場済みで,今はいません.名前の後の * は個別の引き継ぎ設定があることを示します.</TC_SavedList_Tip>
+  <TC_NoSaved>保存した入植者はまだいません.</TC_NoSaved>
+  <TC_ImportLegacy>VeteranColonistのデータを取り込む ({0})</TC_ImportLegacy>
+  <TC_ImportLegacy_Tip>VeteranColonistで保存した入植者を,このMODにコピーします.元のファイルは変更しません.\n\nフォルダ: {0}</TC_ImportLegacy_Tip>
+  <TC_ImportedLegacy>{0}人を取り込みました(失敗 {1}人).</TC_ImportedLegacy>
+  <TC_AllOn>すべてオン</TC_AllOn>
+  <TC_AllOn_Tip>待機中の入植者をすべて,この世界の登場候補にします.</TC_AllOn_Tip>
+  <TC_AllOff>すべてオフ</TC_AllOff>
+  <TC_AllOff_Tip>待機中の入植者をすべて,この世界の登場候補から外します.</TC_AllOff_Tip>
+  <TC_JoinToggle_Tip>オン: この世界で登場候補になります.オフ: 登場しません.セーブデータごとに保存され,初期値はオフです.</TC_JoinToggle_Tip>
+  <TC_ExcludedMark>(除外)</TC_ExcludedMark>
+  <TC_Protect_Tip>上書き防止.鍵が黄色の間は,入植者を保存してもこのファイルを上書きしません.クリックで切り替えます.</TC_Protect_Tip>
+  <TC_MissingMods_Tip>今は有効でないMODを使って保存されています.登場したときに,一部の持ち物や状態が失われることがあります.</TC_MissingMods_Tip>
+
+  <!-- 詳細 -->
+  <TC_SelectColonist>保存済みの入植者を選ぶと,ここに詳細が表示されます.</TC_SelectColonist>
+  <TC_AgeYears>{0}歳</TC_AgeYears>
+  <TC_NotBornYet>この世界ではまだ生まれていない</TC_NotBornYet>
+  <TC_Status_Waiting>待機中</TC_Status_Waiting>
+  <TC_Status_Unborn>この世界ではまだ生まれていない</TC_Status_Unborn>
+  <TC_Status_Offered>登場の途中</TC_Status_Offered>
+  <TC_Status_InWorld>このコロニーに在籍</TC_Status_InWorld>
+  <TC_Status_Native>この世界の出身(死亡または不在)</TC_Status_Native>
+  <TC_Status_Arrived>登場済み</TC_Status_Arrived>
+  <TC_Traits>特性</TC_Traits>
+  <TC_Skills>得意なスキル</TC_Skills>
+  <TC_Origin>前世</TC_Origin>
+  <TC_FromLegacy>VeteranColonistから取り込み ({0})</TC_FromLegacy>
+  <TC_ColonyWorld>{1} の {0}</TC_ColonyWorld>
+  <TC_SavedOn>保存日時 {0}</TC_SavedOn>
+  <TC_MissingMods>無効なMOD</TC_MissingMods>
+  <TC_LegacyNoModInfo>不明(VeteranColonistのファイルにはMODの記録がありません)</TC_LegacyNoModInfo>
+  <TC_InheritFor>引き継ぎ</TC_InheritFor>
+  <TC_InheritOwn>個別設定</TC_InheritOwn>
+  <TC_InheritShared>共通設定</TC_InheritShared>
+  <TC_ArriveNow>今すぐ登場</TC_ArriveNow>
+  <TC_ArriveNow_Tip>この入植者を,選んだ方法ですぐに今のゲームへ登場させます.</TC_ArriveNow_Tip>
+  <TC_BabyCannot>赤子はポッド降下のみ</TC_BabyCannot>
+  <TC_ArriveFailed>{0}は,今はその方法で登場できませんでした.</TC_ArriveFailed>
+  <TC_EditInherit>引き継ぎ設定...</TC_EditInherit>
+  <TC_EditInherit_Tip>共通設定とは別に,この入植者が何を引き継ぐかを選びます.</TC_EditInherit_Tip>
+  <TC_UseShared>共通設定に戻す</TC_UseShared>
+  <TC_Delete>ファイルを削除</TC_Delete>
+  <TC_Delete_Tip>この入植者の保存ファイルを削除します.すでにゲーム内にいる入植者はそのまま残ります.</TC_Delete_Tip>
+  <TC_DeleteConfirm>{0}の保存ファイルを削除しますか? 元に戻せません.</TC_DeleteConfirm>
+  <TC_LoadFailed>{0}の保存ファイルを読み込めませんでした.詳しくはログを見てください.</TC_LoadFailed>
+
+  <!-- 引き継ぎ -->
+  <TC_AgeFollowsBirthDate>年齢は生年月日に準拠</TC_AgeFollowsBirthDate>
+  <TC_AgeFollowsBirthDate_Tip>オン: 保存された生年月日から,この世界での年齢を決めます.その年齢より年上では登場しません.まだ生まれていない入植者は登場しません.若返って大人の生い立ちに満たない年齢になった場合は,大人の生い立ちを外します.\n\nオフ: 保存時の年齢のまま登場し,生年月日は無視します.</TC_AgeFollowsBirthDate_Tip>
+  <TC_InheritHeader>加入時の引き継ぎ</TC_InheritHeader>
+  <TC_InheritDesc>オフの項目は,登場時に新しく生成します.入植者ごとの個別設定もできます(入植者タブ).</TC_InheritDesc>
+  <TC_Inherit_Traits>特性</TC_Inherit_Traits>
+  <TC_Inherit_Traits_Tip>オフ: 特性を引き直します.遺伝子由来の特性は残ります.</TC_Inherit_Traits_Tip>
+  <TC_Inherit_Skills>スキル</TC_Inherit_Skills>
+  <TC_Inherit_Skills_Tip>オフ: スキルレベルと経験値を,経歴と特性から生成し直します.Vanilla Skills Expandedの専門技能も空になります.</TC_Inherit_Skills_Tip>
+  <TC_Inherit_Xenogenes>異種遺伝子</TC_Inherit_Xenogenes>
+  <TC_Inherit_Xenogenes_Tip>オフ: ゼノジャームなどで後から得た遺伝子を取り除きます.生まれ持った遺伝子は残ります.</TC_Inherit_Xenogenes_Tip>
+  <TC_Inherit_Health>負傷と症状</TC_Inherit_Health>
+  <TC_Inherit_Health_Tip>オフ: 負傷,傷跡,欠損,慢性疾患,依存症,一時的な状態(薬物の効果,時限付きの効果,病気など)を取り除きます.遺伝子由来の状態は残し,遺伝的な薬物依存は摂取直後の状態に戻します.義肢・バイオニクスは別の項目です.</TC_Inherit_Health_Tip>
+  <TC_Inherit_Psychic>超能力・特殊能力</TC_Inherit_Psychic>
+  <TC_Inherit_Psychic_Tip>オフ: サイリンク,サイキャスト,後から覚えた能力を取り除きます.遺伝子や今あるインプラントが与える能力は残ります.</TC_Inherit_Psychic_Tip>
+  <TC_Inherit_Gear>衣服・武器・所持品</TC_Inherit_Gear>
+  <TC_Inherit_Gear_Tip>オフ: 持ち物を破棄し,標準的な服と武器を新しく生成します.</TC_Inherit_Gear_Tip>
+  <TC_Inherit_Memories>気分の記憶</TC_Inherit_Memories>
+  <TC_Inherit_Memories_Tip>オフ: 気分の記憶をすべて忘れます.</TC_Inherit_Memories_Tip>
+  <TC_Inherit_Romance>恋人・婚姻関係</TC_Inherit_Romance>
+  <TC_Inherit_Romance_Tip>オン: 相手もこの世界にいる場合に,配偶者,婚約者,恋人と,それぞれの元の関係を復元します(登場済みの保存入植者や,このゲームから保存した入植者が相手).</TC_Inherit_Romance_Tip>
+  <TC_Inherit_Family>親子関係</TC_Inherit_Family>
+  <TC_Inherit_Family_Tip>オン: 相手もこの世界にいる場合に,親子の関係を復元します.</TC_Inherit_Family_Tip>
+  <TC_Inherit_Records>記録</TC_Inherit_Records>
+  <TC_Inherit_Records_Tip>オフ: 撃破数,治療した人数,調理した食事の数,入植者としての在籍時間など,記録をすべて0に戻します.</TC_Inherit_Records_Tip>
+  <TC_Inherit_Title>爵位</TC_Inherit_Title>
+  <TC_Inherit_Title_Tip>オン: 保存されていた爵位と好意を,この世界の帝国があらためて与えます.オフ: 爵位なしで登場します.</TC_Inherit_Title_Tip>
+  <TC_Inherit_IdeologyMatchPlayer>コロニーのイデオロギーにする</TC_Inherit_IdeologyMatchPlayer>
+  <TC_Inherit_IdeologyMatchPlayer_Tip>オン: 登場する入植者は,プレイヤーのメインイデオロギーになります.オフ: ゲーム本体に任せます.前の世界のイデオロギーはこの世界にないため,イデオロギーなしになることがあります.</TC_Inherit_IdeologyMatchPlayer_Tip>
+  <TC_InheritFor_Title>引き継ぎ: {0}</TC_InheritFor_Title>
+  <TC_InheritFor_Desc>保存すると,この入植者の個別設定になり,共通設定の代わりに使われます.</TC_InheritFor_Desc>
+  <TC_SaveOwn>個別設定として保存</TC_SaveOwn>
+
+  <!-- 登場 -->
+  <TC_ArrivalTiming>頻度</TC_ArrivalTiming>
+  <TC_Mtb>平均 {0}日に1回</TC_Mtb>
+  <TC_Mtb_Tip>登場の平均間隔です.ゲーム内の1時間ごとに判定するので,実際の間隔はばらつきます.</TC_Mtb_Tip>
+  <TC_Grace>最初の{0}日は登場しない</TC_Grace>
+  <TC_Grace_Tip>ゲーム開始からこの日数が経つまでは,誰も登場しません.</TC_Grace_Tip>
+  <TC_ArrivalPatterns>登場方法</TC_ArrivalPatterns>
+  <TC_ArrivalPatterns_Desc>方法ごとの重みです(0 = 使わない).かっこ内は実際の割合です.</TC_ArrivalPatterns_Desc>
+  <TC_AllWeightsZero>すべての重みが0なので,自然には誰も登場しません.</TC_AllWeightsZero>
+  <TC_ArriveRandomNow>今すぐ誰かを登場させる</TC_ArriveRandomNow>
+  <TC_NobodyCanArrive>今は誰も登場できません.入植者タブで,保存済みの入植者をオンにしてください.</TC_NobodyCanArrive>
+  <TC_Pattern_Wanderer>放浪者</TC_Pattern_Wanderer>
+  <TC_Pattern_Wanderer_Tip>マップの端から歩いて来て,そのまま加入します.</TC_Pattern_Wanderer_Tip>
+  <TC_Pattern_Chased>追われる者</TC_Pattern_Chased>
+  <TC_Pattern_Chased_Tip>追っ手から逃げながら加入を求めて来ます(クエスト).受け入れると襲撃が来ます.</TC_Pattern_Chased_Tip>
+  <TC_Pattern_Prisoner>囚われの身</TC_Pattern_Prisoner>
+  <TC_Pattern_Prisoner_Tip>敵のキャンプに捕らわれています.救出すると加入します(クエスト).</TC_Pattern_Prisoner_Tip>
+  <TC_Pattern_Refugee>行き倒れ</TC_Pattern_Refugee>
+  <TC_Pattern_Refugee_Tip>負傷して動けず,救助を待っています(クエスト).</TC_Pattern_Refugee_Tip>
+  <TC_Pattern_WildMan>野人</TC_Pattern_WildMan>
+  <TC_Pattern_WildMan_Tip>野人として現れます.手なずけるか捕らえると仲間にできます.</TC_Pattern_WildMan_Tip>
+  <TC_Pattern_DropPod>ポッド降下</TC_Pattern_DropPod>
+  <TC_Pattern_DropPod_Tip>ドロップポッドで降りて来て,加入します.歩けない赤子はこの方法でのみ登場します.</TC_Pattern_DropPod_Tip>
+
+  <!-- New game: starting colonists -->
+  <TC_PickSoul>転生者から選ぶ</TC_PickSoul>
+  <TC_PickSoul_Tip>選んでいる入植者を,保存してある転生者に置き換えます.あとで他の転生者が登場したとき,人間関係も戻ります.</TC_PickSoul_Tip>
+  <TC_PickSoul_Title>初期メンバーにする転生者</TC_PickSoul_Title>
+  <TC_PickSoul_None>選べる転生者がいません.</TC_PickSoul_None>
+  <TC_PickSoul_Current>転生者</TC_PickSoul_Current>
+  <TC_RandomizeTensei>{0}は転生者です.ランダム生成すると別人に置き換わり,{0}は待機中に戻ります.よろしいですか?</TC_RandomizeTensei>
+  <!-- Inheritance: more items -->
+  <TC_Inherit_FirstName>名</TC_Inherit_FirstName>
+  <TC_Inherit_FirstName_Tip>オフ: 新しい名を付けます.</TC_Inherit_FirstName_Tip>
+  <TC_Inherit_NickName>ニックネーム</TC_Inherit_NickName>
+  <TC_Inherit_NickName_Tip>オフ: 新しいニックネームを付けます.</TC_Inherit_NickName_Tip>
+  <TC_Inherit_LastName>姓</TC_Inherit_LastName>
+  <TC_Inherit_LastName_Tip>オフ: 新しい姓を付けます.</TC_Inherit_LastName_Tip>
+  <TC_Inherit_JobTitle>肩書き</TC_Inherit_JobTitle>
+  <TC_Inherit_JobTitle_Tip>オフ: 自分で付けた肩書きを消し,経歴の肩書きに戻します.</TC_Inherit_JobTitle_Tip>
+  <TC_Inherit_Backstory>経歴</TC_Inherit_Backstory>
+  <TC_Inherit_Backstory_Tip>オフ: 子供時代と大人時代の経歴を選び直します.できない仕事やスキルの伸びも変わります.</TC_Inherit_Backstory_Tip>
+  <TC_Inherit_Appearance>外見</TC_Inherit_Appearance>
+  <TC_Inherit_Appearance_Tip>オフ: 髪型,ひげ,タトゥー,頭の形,体型を作り直します.肌と髪の色は遺伝子で決まるため残ります.</TC_Inherit_Appearance_Tip>
+  <TC_Inherit_Passions>情熱</TC_Inherit_Passions>
+  <TC_Inherit_Passions_Tip>オン: スキルを引き継がない場合も,前世の情熱(炎のマーク)は残します.オフ: 情熱を生成し直します.</TC_Inherit_Passions_Tip>
+  <TC_Inherit_Implants>義肢・バイオニクス</TC_Inherit_Implants>
+  <TC_Inherit_Implants_Tip>オフ: 義肢,バイオニクス,インプラントを取り除きます.サイリンクは超能力の項目に従います.</TC_Inherit_Implants_Tip>
+  <TC_PastLifeMemory>転生の余韻</TC_PastLifeMemory>
+  <TC_PastLifeMemory_Tip>オン: 登場してから10日間,「転生の余韻」の思い出がつきます(気分+3).</TC_PastLifeMemory_Tip>
+  <TC_GeneralHeader>全般</TC_GeneralHeader>
+  <TC_InheritGroup_Name>名前</TC_InheritGroup_Name>
+  <TC_InheritGroup_Person>人となり</TC_InheritGroup_Person>
+  <TC_InheritGroup_Ability>能力</TC_InheritGroup_Ability>
+  <TC_InheritGroup_Body>体</TC_InheritGroup_Body>
+  <TC_InheritGroup_Belongings>持ち物</TC_InheritGroup_Belongings>
+  <TC_InheritGroup_Relations>人間関係</TC_InheritGroup_Relations>
+  <TC_InheritGroup_Past>記憶と経歴の記録</TC_InheritGroup_Past>
+  <TC_InheritGroup_Faith>信仰</TC_InheritGroup_Faith>
+</LanguageData>

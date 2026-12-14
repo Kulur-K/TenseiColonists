@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Fired only by Tensei Colonists (baseChance 0): the storyteller never picks these on its own. -->
+
+  <IncidentDef>
+    <defName>TC_Wanderer</defName>
+    <label>a soul returns: wanderer</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>TenseiColonists.IncidentWorker_TenseiWanderer</workerClass>
+    <baseChance>0</baseChance>
+    <pawnKind>Colonist</pawnKind>
+    <letterLabel>{PAWN_nameDef} arrives</letterLabel>
+    <letterText>{PAWN_nameDef} walks in from the edge of the map and asks to join you.\n\n{PAWN_pronoun} carries memories of a life lived in another world, and looks at your colony as if {PAWN_pronoun} had been waiting to find it.</letterText>
+    <letterDef>PositiveEvent</letterDef>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>TC_WildMan</defName>
+    <label>a soul returns: wild</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>TenseiColonists.IncidentWorker_TenseiWildMan</workerClass>
+    <baseChance>0</baseChance>
+    <letterLabel>Wild person: {PAWN_nameDef}</letterLabel>
+    <letterText>A wild person named {PAWN_nameDef} has wandered into the area.\n\nSomething about {PAWN_objective} feels familiar, as if {PAWN_pronoun} remembers another life but has forgotten how to live among people. Tame or capture {PAWN_objective} to bring {PAWN_objective} back.</letterText>
+    <letterDef>NeutralEvent</letterDef>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>TC_DropPod</defName>
+    <label>a soul returns: drop pod</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>TenseiColonists.IncidentWorker_TenseiDropPod</workerClass>
+    <baseChance>0</baseChance>
+    <letterLabel>{PAWN_nameDef} falls from the sky</letterLabel>
+    <letterText>A drop pod has come down nearby. Inside is {PAWN_nameDef}, who joins your colony.\n\nNobody knows who sent the pod. {PAWN_nameDef} only says {PAWN_pronoun} has been here before, in another life.</letterText>
+    <letterDef>PositiveEvent</letterDef>
+  </IncidentDef>
+
+</Defs>

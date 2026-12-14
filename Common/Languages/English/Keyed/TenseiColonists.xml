@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tabs and common -->
+  <TC_Tab_Colonists>Colonists</TC_Tab_Colonists>
+  <TC_Tab_Inherit>Inheritance</TC_Tab_Inherit>
+  <TC_Tab_Arrival>Arrival</TC_Tab_Arrival>
+  <TC_Reset>Reset to defaults</TC_Reset>
+  <TC_Reset_Tip>Resets every setting of this mod. Saved colonist files and their overwrite protection are kept.</TC_Reset_Tip>
+  <TC_ResetConfirm>Reset all Tensei Colonists settings to their defaults? Saved colonists are not affected.</TC_ResetConfirm>
+
+  <!-- Export -->
+  <TC_ExportList>Save colonists</TC_ExportList>
+  <TC_ExportList_Tip>Colonists and slaves of the current game, including those away in caravans. Check the ones to save to a file.</TC_ExportList_Tip>
+  <TC_StartGameToExport>Load a game to save its colonists.</TC_StartGameToExport>
+  <TC_SlaveMark>(slave)</TC_SlaveMark>
+  <TC_AwayMark>(away)</TC_AwayMark>
+  <TC_AlreadySaved_Tip>Already saved. Saving again updates the file.</TC_AlreadySaved_Tip>
+  <TC_SelectAll>Select all</TC_SelectAll>
+  <TC_SelectNone>Select none</TC_SelectNone>
+  <TC_Export>Save checked ({0})</TC_Export>
+  <TC_Export_Tip>Saves the checked colonists. A colonist saved before is updated after a confirmation; protected files are never overwritten.</TC_Export_Tip>
+  <TC_OverwriteConfirm>These colonists are already saved. Overwriting replaces the earlier save.</TC_OverwriteConfirm>
+  <TC_Overwrite>Overwrite</TC_Overwrite>
+  <TC_NewOnly>Save new ones only</TC_NewOnly>
+  <TC_Exported>Saved:</TC_Exported>
+  <TC_NothingExported>Nobody was saved.</TC_NothingExported>
+  <TC_ProtectedSkipped>Not saved because their file is protected:</TC_ProtectedSkipped>
+
+  <!-- Saved list -->
+  <TC_SavedList>Saved colonists ({0})</TC_SavedList>
+  <TC_SavedList_Tip>Green: waiting, may arrive. Grey: left out, or not born yet in this world. Blue: on the way (quest or wild). Yellow: in this colony. Red: arrived before, no longer here. * means own inheritance settings.</TC_SavedList_Tip>
+  <TC_NoSaved>No saved colonists yet.</TC_NoSaved>
+  <TC_ImportLegacy>Import VeteranColonist files ({0})</TC_ImportLegacy>
+  <TC_ImportLegacy_Tip>Copies colonists saved by the VeteranColonist mod into this mod. The original files are not changed.\n\nFolder: {0}</TC_ImportLegacy_Tip>
+  <TC_ImportedLegacy>Imported {0} colonists ({1} failed).</TC_ImportedLegacy>
+  <TC_AllOn>All on</TC_AllOn>
+  <TC_AllOn_Tip>Lets every waiting colonist arrive in this world.</TC_AllOn_Tip>
+  <TC_AllOff>All off</TC_AllOff>
+  <TC_AllOff_Tip>Keeps every waiting colonist from arriving in this world.</TC_AllOff_Tip>
+  <TC_JoinToggle_Tip>On: may arrive in this world. Off: will not. Stored per save game; off by default.</TC_JoinToggle_Tip>
+  <TC_ExcludedMark>(left out)</TC_ExcludedMark>
+  <TC_Protect_Tip>Overwrite protection. While the lock is yellow, saving colonists never overwrites this file. Click to toggle.</TC_Protect_Tip>
+  <TC_MissingMods_Tip>Saved with mods that are not active now. Some of this colonist's things may be lost on arrival.</TC_MissingMods_Tip>
+
+  <!-- Details -->
+  <TC_SelectColonist>Select a saved colonist to see the details.</TC_SelectColonist>
+  <TC_AgeYears>{0} years</TC_AgeYears>
+  <TC_NotBornYet>not born yet here</TC_NotBornYet>
+  <TC_Status_Waiting>Waiting</TC_Status_Waiting>
+  <TC_Status_Unborn>Not born yet in this world</TC_Status_Unborn>
+  <TC_Status_Offered>On the way</TC_Status_Offered>
+  <TC_Status_InWorld>In this colony</TC_Status_InWorld>
+  <TC_Status_Native>From this world (dead or gone)</TC_Status_Native>
+  <TC_Status_Arrived>Arrived before</TC_Status_Arrived>
+  <TC_Traits>Traits</TC_Traits>
+  <TC_Skills>Best skills</TC_Skills>
+  <TC_Origin>Previous life</TC_Origin>
+  <TC_FromLegacy>Imported from VeteranColonist ({0})</TC_FromLegacy>
+  <TC_ColonyWorld>{0}, on {1}</TC_ColonyWorld>
+  <TC_SavedOn>Saved on {0}</TC_SavedOn>
+  <TC_MissingMods>Missing mods</TC_MissingMods>
+  <TC_LegacyNoModInfo>Unknown (VeteranColonist files do not record mods)</TC_LegacyNoModInfo>
+  <TC_InheritFor>Inheritance</TC_InheritFor>
+  <TC_InheritOwn>Own settings</TC_InheritOwn>
+  <TC_InheritShared>Shared settings</TC_InheritShared>
+  <TC_ArriveNow>Arrive now</TC_ArriveNow>
+  <TC_ArriveNow_Tip>Brings this colonist into the current game right away, the way you choose.</TC_ArriveNow_Tip>
+  <TC_BabyCannot>babies only by drop pod</TC_BabyCannot>
+  <TC_ArriveFailed>{0} could not arrive that way right now.</TC_ArriveFailed>
+  <TC_EditInherit>Inheritance...</TC_EditInherit>
+  <TC_EditInherit_Tip>Choose what this colonist keeps, apart from the shared settings.</TC_EditInherit_Tip>
+  <TC_UseShared>Use shared settings</TC_UseShared>
+  <TC_Delete>Delete file</TC_Delete>
+  <TC_Delete_Tip>Deletes this saved colonist's file. A colonist already in a game stays there.</TC_Delete_Tip>
+  <TC_DeleteConfirm>Delete the saved file of {0}? This cannot be undone.</TC_DeleteConfirm>
+  <TC_LoadFailed>The saved file of {0} could not be loaded. See the log for details.</TC_LoadFailed>
+
+  <!-- Inheritance -->
+  <TC_AgeFollowsBirthDate>Age follows the birth date</TC_AgeFollowsBirthDate>
+  <TC_AgeFollowsBirthDate_Tip>On: the saved birth date decides the age in this world, and colonists never arrive older than that. Colonists not born yet do not arrive. A colonist made younger than an adulthood allows loses the adulthood backstory.\n\nOff: colonists arrive at their saved age and the birth date is ignored.</TC_AgeFollowsBirthDate_Tip>
+  <TC_InheritHeader>What colonists keep</TC_InheritHeader>
+  <TC_InheritDesc>Anything switched off is generated anew on arrival. A colonist can have own settings (Colonists tab).</TC_InheritDesc>
+  <TC_Inherit_Traits>Traits</TC_Inherit_Traits>
+  <TC_Inherit_Traits_Tip>Off: traits are rolled again. Traits from genes stay.</TC_Inherit_Traits_Tip>
+  <TC_Inherit_Skills>Skills</TC_Inherit_Skills>
+  <TC_Inherit_Skills_Tip>Off: skill levels and experience are generated again from backstory and traits. Vanilla Skills Expanded expertise is cleared too.</TC_Inherit_Skills_Tip>
+  <TC_Inherit_Xenogenes>Xenogenes</TC_Inherit_Xenogenes>
+  <TC_Inherit_Xenogenes_Tip>Off: genes gained later (xenogerms) are removed. Germline genes stay.</TC_Inherit_Xenogenes_Tip>
+  <TC_Inherit_Health>Injuries and conditions</TC_Inherit_Health>
+  <TC_Inherit_Health_Tip>Off: removes injuries, scars, missing parts, chronic illnesses, addictions and temporary states (drug highs, timed effects, illnesses). States from genes stay; genetic drug dependencies count as freshly dosed. Prosthetics and bionics have their own setting.</TC_Inherit_Health_Tip>
+  <TC_Inherit_Psychic>Psychic and special abilities</TC_Inherit_Psychic>
+  <TC_Inherit_Psychic_Tip>Off: removes the psylink, psycasts and learned abilities. Abilities from genes or from current implants stay.</TC_Inherit_Psychic_Tip>
+  <TC_Inherit_Gear>Clothes, weapons and items</TC_Inherit_Gear>
+  <TC_Inherit_Gear_Tip>Off: carried things are dropped and new basic clothes and a weapon are generated.</TC_Inherit_Gear_Tip>
+  <TC_Inherit_Memories>Mood memories</TC_Inherit_Memories>
+  <TC_Inherit_Memories_Tip>Off: all mood memories are forgotten.</TC_Inherit_Memories_Tip>
+  <TC_Inherit_Romance>Lovers and marriage</TC_Inherit_Romance>
+  <TC_Inherit_Romance_Tip>On: spouse, fiance, lover and their former versions are restored when the partner is also in this world (another saved colonist who arrived, or a colonist saved from this game).</TC_Inherit_Romance_Tip>
+  <TC_Inherit_Family>Parents and children</TC_Inherit_Family>
+  <TC_Inherit_Family_Tip>On: parent and child relations are restored when the relative is also in this world.</TC_Inherit_Family_Tip>
+  <TC_Inherit_Records>Records</TC_Inherit_Records>
+  <TC_Inherit_Records_Tip>Off: kills, patients treated, meals cooked, time as colonist and every other record go back to 0.</TC_Inherit_Records_Tip>
+  <TC_Inherit_Title>Royal title</TC_Inherit_Title>
+  <TC_Inherit_Title_Tip>On: the saved title and favor are given again by the empire of this world. Off: no title.</TC_Inherit_Title_Tip>
+  <TC_Inherit_IdeologyMatchPlayer>Take the colony's ideoligion</TC_Inherit_IdeologyMatchPlayer>
+  <TC_Inherit_IdeologyMatchPlayer_Tip>On: arriving colonists follow your primary ideoligion. Off: left to the game; the old world's ideoligion does not exist here, so they may end up with none.</TC_Inherit_IdeologyMatchPlayer_Tip>
+  <TC_InheritFor_Title>Inheritance: {0}</TC_InheritFor_Title>
+  <TC_InheritFor_Desc>Saving makes these the own settings of this colonist. They are used instead of the shared settings.</TC_InheritFor_Desc>
+  <TC_SaveOwn>Save as own settings</TC_SaveOwn>
+
+  <!-- Arrival -->
+  <TC_ArrivalTiming>When</TC_ArrivalTiming>
+  <TC_Mtb>On average once every {0} days</TC_Mtb>
+  <TC_Mtb_Tip>Average time between arrivals. Checked every in-game hour, so the real gaps vary.</TC_Mtb_Tip>
+  <TC_Grace>Nobody for the first {0} days</TC_Grace>
+  <TC_Grace_Tip>No arrivals until the game has run this many days.</TC_Grace_Tip>
+  <TC_ArrivalPatterns>How</TC_ArrivalPatterns>
+  <TC_ArrivalPatterns_Desc>Relative weight of each way (0 = never). The share is shown in brackets.</TC_ArrivalPatterns_Desc>
+  <TC_AllWeightsZero>Every weight is 0, so nobody arrives on their own.</TC_AllWeightsZero>
+  <TC_ArriveRandomNow>Someone arrives now</TC_ArriveRandomNow>
+  <TC_NobodyCanArrive>Nobody can arrive right now. Switch some saved colonists on in the Colonists tab.</TC_NobodyCanArrive>
+  <TC_Pattern_Wanderer>Wanderer</TC_Pattern_Wanderer>
+  <TC_Pattern_Wanderer_Tip>Walks in from the map edge and joins at once.</TC_Pattern_Wanderer_Tip>
+  <TC_Pattern_Chased>Chased</TC_Pattern_Chased>
+  <TC_Pattern_Chased_Tip>Asks to join while raiders chase them (quest). Accepting brings the raid.</TC_Pattern_Chased_Tip>
+  <TC_Pattern_Prisoner>Prisoner</TC_Pattern_Prisoner>
+  <TC_Pattern_Prisoner_Tip>Held in an enemy camp. Free them and they join (quest).</TC_Pattern_Prisoner_Tip>
+  <TC_Pattern_Refugee>Stranded</TC_Pattern_Refugee>
+  <TC_Pattern_Refugee_Tip>Wounded and unable to move, waiting for rescue (quest).</TC_Pattern_Refugee_Tip>
+  <TC_Pattern_WildMan>Wild</TC_Pattern_WildMan>
+  <TC_Pattern_WildMan_Tip>Appears as a wild person. Tame or capture them to recruit.</TC_Pattern_WildMan_Tip>
+  <TC_Pattern_DropPod>Drop pod</TC_Pattern_DropPod>
+  <TC_Pattern_DropPod_Tip>Lands in a drop pod and joins. Babies, who cannot walk, only arrive this way.</TC_Pattern_DropPod_Tip>
+
+  <!-- New game: starting colonists -->
+  <TC_PickSoul>Pick reborn</TC_PickSoul>
+  <TC_PickSoul_Tip>Replace the selected colonist with a saved colonist. Their relations come back when the other saved colonists arrive later.</TC_PickSoul_Tip>
+  <TC_PickSoul_Title>Choose a reborn colonist</TC_PickSoul_Title>
+  <TC_PickSoul_None>There is no saved colonist that can be chosen.</TC_PickSoul_None>
+  <TC_PickSoul_Current>Reborn colonist</TC_PickSoul_Current>
+  <TC_RandomizeTensei>{0} is a reborn colonist. Randomizing replaces them with someone else, and they go back to waiting. Continue?</TC_RandomizeTensei>
+  <!-- Inheritance: more items -->
+  <TC_Inherit_FirstName>First name</TC_Inherit_FirstName>
+  <TC_Inherit_FirstName_Tip>Off: gets a new first name.</TC_Inherit_FirstName_Tip>
+  <TC_Inherit_NickName>Nickname</TC_Inherit_NickName>
+  <TC_Inherit_NickName_Tip>Off: gets a new nickname.</TC_Inherit_NickName_Tip>
+  <TC_Inherit_LastName>Last name</TC_Inherit_LastName>
+  <TC_Inherit_LastName_Tip>Off: gets a new last name.</TC_Inherit_LastName_Tip>
+  <TC_Inherit_JobTitle>Title (job)</TC_Inherit_JobTitle>
+  <TC_Inherit_JobTitle_Tip>Off: a custom title is removed; the title of the backstory is shown again.</TC_Inherit_JobTitle_Tip>
+  <TC_Inherit_Backstory>Backstory</TC_Inherit_Backstory>
+  <TC_Inherit_Backstory_Tip>Off: childhood and adulthood are chosen again. Disabled work and skill bonuses change with them.</TC_Inherit_Backstory_Tip>
+  <TC_Inherit_Appearance>Appearance</TC_Inherit_Appearance>
+  <TC_Inherit_Appearance_Tip>Off: hairstyle, beard, tattoos, head and body shape are made again. Skin and hair colour come from genes and stay.</TC_Inherit_Appearance_Tip>
+  <TC_Inherit_Passions>Passions</TC_Inherit_Passions>
+  <TC_Inherit_Passions_Tip>On: passions (the flames) from the previous life stay even when skills are not inherited. Off: passions are generated again.</TC_Inherit_Passions_Tip>
+  <TC_Inherit_Implants>Prosthetics and bionics</TC_Inherit_Implants>
+  <TC_Inherit_Implants_Tip>Off: removes prosthetics, bionics and implants. Psylinks follow the psychic setting.</TC_Inherit_Implants_Tip>
+  <TC_PastLifeMemory>Afterglow of rebirth</TC_PastLifeMemory>
+  <TC_PastLifeMemory_Tip>On: arriving colonists get an "afterglow of rebirth" mood memory for 10 days (+3 mood).</TC_PastLifeMemory_Tip>
+  <TC_GeneralHeader>General</TC_GeneralHeader>
+  <TC_InheritGroup_Name>Name</TC_InheritGroup_Name>
+  <TC_InheritGroup_Person>Character</TC_InheritGroup_Person>
+  <TC_InheritGroup_Ability>Abilities</TC_InheritGroup_Ability>
+  <TC_InheritGroup_Body>Body</TC_InheritGroup_Body>
+  <TC_InheritGroup_Belongings>Belongings</TC_InheritGroup_Belongings>
+  <TC_InheritGroup_Relations>Relations</TC_InheritGroup_Relations>
+  <TC_InheritGroup_Past>Memories and records</TC_InheritGroup_Past>
+  <TC_InheritGroup_Faith>Faith</TC_InheritGroup_Faith>
+</LanguageData>

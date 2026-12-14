@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Started only by Tensei Colonists (isRootSpecial, weight 0): the storyteller never picks these.
+       Each takes the prepared colonist through TenseiColonists.QuestNode_TenseiPawn. -->
+
+  <!-- ===================== Chased: a returning soul runs from raiders ===================== -->
+
+  <QuestScriptDef>
+    <defName>TC_Util_JoinerWalkIn</defName>
+    <root Class="QuestNode_Sequence">
+      <nodes>
+        <li Class="TenseiColonists.QuestNode_TenseiPawn">
+          <storeAs>joiner</storeAs>
+          <passToWorld>true</passToWorld>
+        </li>
+        <li Class="QuestNode_SetChildCount">
+          <pawns>$joiner</pawns>
+        </li>
+        <li Class="QuestNode_Delay">
+          <delayTicks>$(randInt(600,1200))</delayTicks>
+          <node Class="QuestNode_Sequence">
+            <nodes>
+              <li Class="QuestNode_PawnsArrive">
+                <pawns>$joiner</pawns>
+                <joinPlayer>true</joinPlayer>
+                <isSingleReward>true</isSingleReward>
+                <rewardDetailsHidden>true</rewardDetailsHidden>
+              </li>
+              <li Class="QuestNode_SendSignals">
+                <outSignals>JoinerArrived</outSignals>
+              </li>
+            </nodes>
+          </node>
+        </li>
+      </nodes>
+    </root>
+  </QuestScriptDef>
+
+  <QuestScriptDef>
+    <defName>TC_Quest_Chased</defName>
+    <rootSelectionWeight>0</rootSelectionWeight>
+    <isRootSpecial>true</isRootSpecial>
+    <expireDaysRange>0.3</expireDaysRange>
+    <rootIncreasesPopulation>true</rootIncreasesPopulation>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->[joiner_nameDef] Remembers</li>
+        <li>questName->A Soul on the Run</li>
+        <li>questName->[joiner_nameDef]'s Second Life</li>
+        <li>questName->[joiner_nameDef] Hunted by [enemyFaction_pawnsPlural]</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->[joiner_nameDef], a [joiner_age]-year-old [joiner_title], is calling from nearby. [joiner_pronoun] says [joiner_pronoun] once lived another life, in another world, and has been looking for a place like yours ever since.
+\nBut [enemyFaction_pawnsPlural] from [enemyFaction_name] are right behind [joiner_objective]. If you take [joiner_objective] in, you will have to fight them off. The group of [enemyFaction_pawnsPlural] is composed of: \n\n[raid/raidPawnKinds]</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <root Class="QuestNode_Sequence">
+      <nodes>
+        <li Class="QuestNode_SubScript">
+          <def>Util_RandomizePointsChallengeRating</def>
+        </li>
+        <li Class="QuestNode_GetMap" />
+        <li Class="QuestNode_GetWalkInSpot" />
+        <li Class="QuestNode_GetFaction">
+          <allowEnemy>true</allowEnemy>
+          <mustBePermanentEnemy>true</mustBePermanentEnemy>
+          <storeAs>enemyFaction</storeAs>
+        </li>
+        <li Class="QuestNode_SubScript">
+          <def>TC_Util_JoinerWalkIn</def>
+        </li>
+        <li Class="QuestNode_Set">
+          <name>raidDelayTicks</name>
+          <value>$(roundToTicksRough(randInt(1800, 2400)))</value>
+        </li>
+        <li Class="QuestNode_Delay">
+          <delayTicks>$raidDelayTicks</delayTicks>
+          <node Class="QuestNode_SubScript">
+            <def>Util_Raid</def>
+            <prefix>raid</prefix>
+            <parms>
+              <inSignal>$inSignal</inSignal>
+              <map>$map</map>
+              <points>$points</points>
+              <enemyFaction>$enemyFaction</enemyFaction>
+              <walkInSpot>$walkInSpot</walkInSpot>
+              <customLetterLabel TKey="LetterLabelChasingSoul">{BASELABEL} chasing [../joiner_nameDef]</customLetterLabel>
+              <customLetterText TKey="LetterTextChasingSoul">{BASETEXT}
+              \nThe [enemyFaction_pawnsPlural] have come for [../joiner_nameDef].</customLetterText>
+            </parms>
+          </node>
+        </li>
+        <li Class="QuestNode_Delay">
+          <delayTicks>$($raidDelayTicks+600)</delayTicks>
+          <node Class="QuestNode_End" />
+        </li>
+      </nodes>
+    </root>
+  </QuestScriptDef>
+
+  <!-- ===================== Prisoner: a returning soul held captive ===================== -->
+
+  <QuestScriptDef>
+    <defName>TC_Quest_Prisoner</defName>
+    <rootSelectionWeight>0</rootSelectionWeight>
+    <isRootSpecial>true</isRootSpecial>
+    <rootIncreasesPopulation>true</rootIncreasesPopulation>
+    <autoAccept>true</autoAccept>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Freeing [prisoner_nameDef]</li>
+        <li>questName->[prisoner_nameDef] in Chains</li>
+        <li>questName->A Soul Held Captive</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->A prisoner held by [siteFaction_name] has got hold of a radio. [prisoner_nameDef], a [prisoner_age]-year-old [prisoner_title], says [prisoner_pronoun] remembers your colony from another life, and begs you to come.
+\nFree [prisoner_objective] from the camp and [prisoner_pronoun] will join you. [prisoner_pronoun] says that [allSitePartsDescriptionsExceptFirst][tenseiRelationInfo]</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <root Class="QuestNode_Sequence">
+      <nodes>
+        <li Class="QuestNode_SubScript">
+          <def>Util_RandomizePointsChallengeRating</def>
+          <parms>
+            <pointsFactorTwoStar>1.5</pointsFactorTwoStar>
+            <pointsFactorThreeStar>2</pointsFactorThreeStar>
+          </parms>
+        </li>
+        <li Class="QuestNode_SubScript">
+          <def>Util_AdjustPointsForDistantFight</def>
+        </li>
+        <li Class="QuestNode_GetMap" />
+        <li Class="TenseiColonists.QuestNode_TenseiPawn">
+          <storeAs>tenseiPawn</storeAs>
+          <passToWorld>false</passToWorld>
+        </li>
+        <li Class="QuestNode_GetSiteTile">
+          <storeAs>siteTile</storeAs>
+          <preferCloserTiles>true</preferCloserTiles>
+        </li>
+        <li Class="QuestNode_ViolentQuestsAllowed">
+          <node Class="QuestNode_Set">
+            <name>siteThreatChance</name>
+            <value>1</value>
+          </node>
+          <elseNode Class="QuestNode_Set">
+            <name>siteThreatChance</name>
+            <value>0</value>
+          </elseNode>
+        </li>
+        <li Class="QuestNode_GetSitePartDefsByTagsAndFaction">
+          <storeAs>sitePartDefs</storeAs>
+          <storeFactionAs>siteFaction</storeFactionAs>
+          <sitePartsTags>
+            <li>
+              <tag>TC_Prisoner</tag>
+            </li>
+            <li>
+              <tag>PrisonerRescueQuestThreat</tag>
+              <chance>$siteThreatChance</chance>
+            </li>
+          </sitePartsTags>
+        </li>
+        <li Class="QuestNode_GetDefaultSitePartsParams">
+          <tile>$siteTile</tile>
+          <faction>$siteFaction</faction>
+          <sitePartDefs>$sitePartDefs</sitePartDefs>
+          <storeSitePartsParamsAs>sitePartsParams</storeSitePartsParamsAs>
+        </li>
+        <li Class="QuestNode_SubScript">
+          <def>Util_GenerateSite</def>
+          <parms>
+            <hiddenSitePartsPossible>true</hiddenSitePartsPossible>
+          </parms>
+        </li>
+        <li Class="QuestNode_SpawnWorldObjects">
+          <worldObjects>$site</worldObjects>
+          <defsToExcludeFromHyperlinks>Human</defsToExcludeFromHyperlinks>
+        </li>
+        <li Class="QuestNode_WorldObjectTimeout">
+          <worldObject>$site</worldObject>
+          <isQuestTimeout>true</isQuestTimeout>
+          <delayTicks>$(randInt(12,28)*60000)</delayTicks>
+          <inSignalDisable>site.MapGenerated</inSignalDisable>
+          <node Class="QuestNode_End">
+            <outcome>Fail</outcome>
+            <sendStandardLetter>true</sendStandardLetter>
+          </node>
+        </li>
+        <li Class="QuestNode_AddPawnReward">
+          <pawn>$prisoner</pawn>
+          <inSignalChoiceUsed>site.MapGenerated</inSignalChoiceUsed>
+          <rewardDetailsHidden>true</rewardDetailsHidden>
+        </li>
+        <li Class="QuestNode_NoWorldObject">
+          <worldObject>$site</worldObject>
+          <node Class="QuestNode_End" />
+        </li>
+      </nodes>
+    </root>
+  </QuestScriptDef>
+
+  <!-- ===================== Refugee: a returning soul, wounded and stranded ===================== -->
+
+  <QuestScriptDef>
+    <defName>TC_Quest_Refugee</defName>
+    <rootSelectionWeight>0</rootSelectionWeight>
+    <isRootSpecial>true</isRootSpecial>
+    <rootIncreasesPopulation>true</rootIncreasesPopulation>
+    <autoAccept>true</autoAccept>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Finding [refugee_nameDef]</li>
+        <li>questName->[refugee_nameDef], Stranded</li>
+        <li>questName->A Soul Waiting for Help</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->A weak signal reaches your colony. [refugee_nameDef], a [refugee_age]-year-old [refugee_title], is wounded and cannot move.
+\n[refugee_pronoun] says [refugee_pronoun] woke up in this world with the memories of another life, and that you are the only people [refugee_pronoun] trusts. Rescue [refugee_objective] and [refugee_pronoun] will join you.
+\n[refugee_nameDef] says that [allSitePartsDescriptionsExceptFirst][tenseiRelationInfo]</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <root Class="QuestNode_Sequence">
+      <nodes>
+        <li Class="QuestNode_SubScript">
+          <def>Util_RandomizePointsChallengeRating</def>
+          <parms>
+            <pointsFactorTwoStar>1.5</pointsFactorTwoStar>
+            <pointsFactorThreeStar>2</pointsFactorThreeStar>
+          </parms>
+        </li>
+        <li Class="QuestNode_SubScript">
+          <def>Util_AdjustPointsForDistantFight</def>
+        </li>
+        <li Class="QuestNode_GetMap" />
+        <li Class="TenseiColonists.QuestNode_TenseiPawn">
+          <storeAs>tenseiPawn</storeAs>
+          <passToWorld>false</passToWorld>
+        </li>
+        <li Class="QuestNode_GetSiteTile">
+          <storeAs>siteTile</storeAs>
+          <preferCloserTiles>true</preferCloserTiles>
+        </li>
+        <li Class="QuestNode_ViolentQuestsAllowed">
+          <node Class="QuestNode_Set">
+            <name>siteThreatChance</name>
+            <value>0.7</value>
+          </node>
+          <elseNode Class="QuestNode_Set">
+            <name>siteThreatChance</name>
+            <value>0</value>
+          </elseNode>
+        </li>
+        <li Class="QuestNode_GetSitePartDefsByTagsAndFaction">
+          <storeAs>sitePartDefs</storeAs>
+          <storeFactionAs>siteFaction</storeFactionAs>
+          <sitePartsTags>
+            <li>
+              <tag>TC_DownedRefugee</tag>
+            </li>
+            <li>
+              <tag>DownedRefugeeQuestThreat</tag>
+              <chance>$siteThreatChance</chance>
+            </li>
+          </sitePartsTags>
+        </li>
+        <li Class="QuestNode_GetDefaultSitePartsParams">
+          <tile>$siteTile</tile>
+          <faction>$siteFaction</faction>
+          <sitePartDefs>$sitePartDefs</sitePartDefs>
+          <storeSitePartsParamsAs>sitePartsParams</storeSitePartsParamsAs>
+        </li>
+        <li Class="QuestNode_SubScript">
+          <def>Util_GenerateSite</def>
+          <parms>
+            <hiddenSitePartsPossible>true</hiddenSitePartsPossible>
+          </parms>
+        </li>
+        <li Class="QuestNode_SpawnWorldObjects">
+          <worldObjects>$site</worldObjects>
+        </li>
+        <li Class="QuestNode_WorldObjectTimeout">
+          <worldObject>$site</worldObject>
+          <isQuestTimeout>true</isQuestTimeout>
+          <delayTicks>$(randInt(7,15)*60000)</delayTicks>
+          <inSignalDisable>site.MapGenerated</inSignalDisable>
+          <node Class="QuestNode_Sequence">
+            <nodes>
+              <li Class="QuestNode_Letter">
+                <label TKey="LetterLabelSoulLost">Quest expired: [resolvedQuestName]</label>
+                <text TKey="LetterTextSoulLost">The signal from [refugee_nameDef] has gone silent. [refugee_pronoun] can no longer be rescued, but a soul like [refugee_possessive] may find its way back some day.</text>
+              </li>
+              <li Class="QuestNode_End">
+                <outcome>Fail</outcome>
+              </li>
+            </nodes>
+          </node>
+        </li>
+        <li Class="QuestNode_AddPawnReward">
+          <pawn>$refugee</pawn>
+          <inSignalChoiceUsed>site.MapGenerated</inSignalChoiceUsed>
+          <rewardDetailsHidden>true</rewardDetailsHidden>
+        </li>
+        <li Class="QuestNode_NoWorldObject">
+          <worldObject>$site</worldObject>
+          <node Class="QuestNode_End" />
+        </li>
+      </nodes>
+    </root>
+  </QuestScriptDef>
+
+</Defs>

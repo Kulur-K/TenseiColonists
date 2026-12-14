@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TC_DownedRefugee.label>行き倒れた転生者</TC_DownedRefugee.label>
+  <TC_DownedRefugee.description>前世の記憶を持つ旅人が,負傷して動けずにいます.</TC_DownedRefugee.description>
+  <TC_Prisoner.label>囚われた転生者</TC_Prisoner.label>
+  <TC_Prisoner.description>前世の記憶を持つ旅人が,捕らわれています.救出すると仲間に加わります.</TC_Prisoner.description>
+</LanguageData>
