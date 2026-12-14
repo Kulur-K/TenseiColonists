@@ -8,3 +8,7 @@ Source/Build/*/bin/
 # Art drafts (the chosen ones are About/Preview.png and Textures/TenseiColonists/ModIcon.png)
 /Preview-*.png
 Textures/TenseiColonists/ModIcon-*.png
+/TenseiColonists-Preview*.png
+*.psd
+*.af
+*.af~lock~
