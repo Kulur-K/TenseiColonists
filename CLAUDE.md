@@ -4,6 +4,7 @@
 VeteranColonist(Udon氏)に着想を得たが,ライセンスがないため**コード,Def,画像,翻訳はすべて新規**.
 元MODや逆コンパイルしたコードを持ち込まないこと(バニラのコードやDefを参考にするのは可).
 
+- ライセンス: MIT(`LICENSE`).GitHub: Kulur-K/TenseiColonists(Workshop公開時にpublicにする)
 - packageId: `klr.TenseiColonists` / 名前: Tensei Colonists / バージョン 0.1.0(1.0未満は開発中)
 - 対象: RimWorld 1.6 / 1.7(`LoadFolders.xml`: `/`,`Common`,`<版>`)
 - 言語: 英語,日本語のみ.日本語のゲーム内文章は半角の「, . ?」を使う
